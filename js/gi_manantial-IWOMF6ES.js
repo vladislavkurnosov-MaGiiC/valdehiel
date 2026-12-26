@@ -1,0 +1,1 @@
+import"./chunk-CSHSRXO6.js";var t=(await Promise.all([import("./gi_manantial_0_1943426-OTB22SEZ.js"),import("./gi_manantial_1943426_3886852-T4ITRKS6.js")])).map(a=>a.default).join("");export{t as default};
