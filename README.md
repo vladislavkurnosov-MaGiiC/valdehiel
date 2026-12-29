@@ -10,6 +10,6 @@ Juego original de supervivencia en primera persona contra zombis, por rondas, en
 
 La partida se guarda en el navegador de cada uno.
 
-Versión 20. Usa [three.js](https://threejs.org) (MIT) para el dibujo 3D y [Trystero](https://github.com/dmotz/trystero) (MIT) para conectar a los jugadores.
+Versión 21. Usa [three.js](https://threejs.org) (MIT) para el dibujo 3D y [Trystero](https://github.com/dmotz/trystero) (MIT) para conectar a los jugadores.
 
 © 2026. Todos los derechos reservados.
